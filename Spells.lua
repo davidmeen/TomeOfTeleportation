@@ -1076,7 +1076,7 @@ CreateDestination(
 	{
 		CreateItem(248485),		-- Wormhole Generator: Quel'Thalas
 		CreateItem(266370),		-- Dundun's Abundant Travel Method
-	}).SetExpansion(ExpansionShadowlands)
+	}).SetExpansion(ExpansionMidnight)
 
 CreateDestination(
 	GetLocalizedCategoryName("Random"),
