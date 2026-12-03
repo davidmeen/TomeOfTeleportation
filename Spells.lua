@@ -502,6 +502,7 @@ CreateDestination(
 		CreateItem(264367),				-- Mycomancer's Hearthspore
 		CreateItem(281136),				-- Hiveborne Hearthstone
 		CreateItem(281615),				-- Shadeweaver's Hearthstone
+		CreateItem(288912),				-- Wood-Cursed Hearthstone
 	})
 
 -- Any hearthstones that shouldn't be randomised.
